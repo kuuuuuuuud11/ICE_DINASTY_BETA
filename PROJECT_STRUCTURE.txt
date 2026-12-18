@@ -1,0 +1,16 @@
+ICE_DYNASTY_BETA/
+  .env.example
+  .gitignore
+  README.md
+  CHANGELOG.md
+  DATA_SOURCES.md
+  PROJECT_STRUCTURE.txt
+  requirements.txt
+  ice_dynasty/
+    __init__.py
+    __main__.py
+    bot.py
+    config.py
+    db.py
+    engine.py
+    real_data.py
